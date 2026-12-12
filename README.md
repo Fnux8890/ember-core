@@ -63,6 +63,10 @@ The patch checks the exact target class digest before changing the private field
 
 No modpack, game binaries or runtime class files are included in this repository. For implementation context, see the [Java 21 instrumentation API](https://docs.oracle.com/en/java/javase/21/docs/api/java.instrument/java/lang/instrument/Instrumentation.html), [OpenJDK module resolver](https://github.com/openjdk/jdk21u/blob/master/src/java.base/share/classes/java/lang/module/Resolver.java), [ASM](https://asm.ow2.io/) and [NeoForge bus](https://github.com/neoforged/Bus).
 
+## Compare launches
+
+Follow the [paired benchmark protocol](benchmarks/README.md) to compare launch times, check responsiveness and track work deferred to first use. The Python summary tool uses only the standard library.
+
 ## Ember projects
 
 **Ember Core** · [Ember Lazy](https://github.com/Fnux8890/ember-lazy) · [Ember Native](https://github.com/Fnux8890/ember-native) · [Ember Monitor](https://github.com/Fnux8890/ember-monitor)

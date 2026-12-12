@@ -24,3 +24,4 @@ jobs:
           distribution: temurin
           java-version: '21'
       - run: python build.py test
+      - run: python benchmarks/test_compare.py
