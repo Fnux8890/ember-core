@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.pyc
+*.class
+*.jar
+*.log
+*.jfr
+.idea/
+.vscode/
+.DS_Store
